@@ -54,7 +54,7 @@
 					},
 					{
 					"type":"origins:execute_command",
-					"command":"with id uuid @s function tiger:legacy_combatant/dmgcalc1 with storage tiger:legcombat @(id)"
+					"command":"with id uuid @s function tiger:legacy_combatant/dmgcalc/dmgcalc1 with storage tiger:legcombat @(id)"
 					}
 				]
 			}
