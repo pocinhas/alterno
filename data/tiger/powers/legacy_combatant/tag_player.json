@@ -11,6 +11,10 @@
 			{
 			"type":"origins:execute_command",
 			"command":"attribute @s minecraft:generic.attack_speed base set 200"
+			},
+			{
+				"type": "origins:execute_command",
+				"command": "power remove @s tiger:legacy_combatant/fake_crit"
 			}
 		]
 	},
