@@ -1,0 +1,1 @@
+$function tiger:legacy_combatant/tag {target:"$(target)"}

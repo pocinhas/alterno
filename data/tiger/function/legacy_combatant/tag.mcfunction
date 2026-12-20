@@ -1,0 +1,1 @@
+$tag $(target) add legcombat
