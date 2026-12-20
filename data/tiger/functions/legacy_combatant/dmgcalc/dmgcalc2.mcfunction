@@ -10,6 +10,6 @@ $attribute @s minecraft:generic.attack_damage modifier add 1-1-1-1-1 legdmg $(mu
 
 
 #FOR DEBUG, LEAVE COMMENTED
-$with id uuid @s data modify storage tiger:legcombat @(id).dmg set value $(dmg)
-$with id uuid @s data modify storage tiger:legcombat @(id).spd set value $(spd)
-$with id uuid @s data modify storage tiger:legcombat @(id).simplespd set value $(spd)
+#$with id uuid @s data modify storage tiger:legcombat @(id).dmg set value $(dmg)
+#$with id uuid @s data modify storage tiger:legcombat @(id).spd set value $(spd)
+#$with id uuid @s data modify storage tiger:legcombat @(id).simplespd set value $(spd)
