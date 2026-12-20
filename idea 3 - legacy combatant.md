@@ -20,3 +20,5 @@ delta=1.8^{-0.05b-0.01a}\cdot(0.28b+0.87a^{0.5}+0.24ab)
 multiplier=-1+\frac{1.8^{-0.05b-0.01a}\cdot\left(0.32b+a^{0.5}+0.28ab-1\right)}{b} (mc multiplier assumes multiplying by 0 is x*1)
 
 ((0@(x))^2)^(1/2) = abs(x)
+
+gotta fix strenght/weakness effect
