@@ -1,5 +1,3 @@
-# origin-placeholder
+# alternative
 
-creating an origins in collab with friend(s)
-
-if you happen to stumble across this repo, be welcome to create an issue or pr for suggestions
+creating balanced game mechanics. not meant to nerf or buff the player, only change their playstyle.
