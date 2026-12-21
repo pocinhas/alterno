@@ -1,0 +1,1 @@
+title @s actionbar [{"text":"Damage: "},{"storage":"tiger:legcombat","nbt":"result.value","color":"red"}]
