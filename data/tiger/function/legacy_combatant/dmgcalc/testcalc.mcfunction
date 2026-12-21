@@ -1,1 +1,0 @@
-$say strenght is $(amplifier) with crit $(fake_crit)
