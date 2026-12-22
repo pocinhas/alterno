@@ -1,6 +1,7 @@
 {
 	"values":[
 		"alterno:legacy_combatant/loop",
-		"alterno:vanilla/loop"
+		"alterno:vanilla/loop",
+		"alterno:common/loop"
 	]
 }

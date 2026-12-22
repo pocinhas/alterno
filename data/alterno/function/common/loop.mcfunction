@@ -1,0 +1,1 @@
+execute as @a run function alterno:common/exec_common
