@@ -1,5 +1,7 @@
 idea 3 - legacy combatant
 
+/trigger AlterTo_Legacy_Combatant
+
 replicate a "1.8 pvp" player
 
 meant for those legacy pvp crutchers, either to make them more comfortable playing on newer versions, or to make them realistically be on equal footing on a one on one battle in newer versions
@@ -11,9 +13,9 @@ the idea is to make the player's abilities as default's as a human's, whilst mer
 ### passive abilities
 - no attack cooldown - done
 - damage nerf (has to be %) - done
-- no shield - done
+- offhand no shield (works mainhand) - done
 
-to-do: sword blocking, maybe projectile kb
+to-do: maybe projectile kb
 
 probably useful:
 
