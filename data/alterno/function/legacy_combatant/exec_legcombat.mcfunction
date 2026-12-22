@@ -11,3 +11,6 @@ function alterno:legacy_combatant/checks/strength {fake_crit:1.0}
 
 #sword blocking
 execute if items entity @s weapon.mainhand #minecraft:swords unless items entity @s weapon.mainhand *[custom_data~{alterno:{legcombat:1b}}] run item modify entity @s weapon.mainhand alterno:legcombat_sword_blocking
+
+#disable offhand shield
+execute if items entity @s weapon.offhand minecraft:shield[!custom_data~{alterno:{shield_disabled:1b}}] run item modify entity @s weapon.offhand alterno:legcombat_disable_shield
