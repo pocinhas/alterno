@@ -1,0 +1,1 @@
+$attribute @s minecraft:attack_damage modifier add 1-1-1-1-1 $(value) add_multiplied_total
