@@ -12,7 +12,12 @@ execute as @a[tag=legcombat] if function alterno:legacy_combatant/checks/ongroun
 #apply critamplifier 1.0
 execute as @a[tag=legcombat] run function alterno:legacy_combatant/checks/strength {fake_crit:1.0}
 
+#sword blocking
+execute as @a[tag=legcombat] if items entity @s weapon.mainhand #minecraft:swords unless items entity @s weapon.mainhand *[custom_data~{alterno:{legcombat:1b}}] run item modify entity @s weapon.mainhand alterno:legcombat_sword_blocking
 
-execute as @a[tag=legcombat] if items entity @s weapon.mainhand #minecraft:swords unless items entity @s weapon.mainhand *[custom_data~{alterno:{legcombat:1b}}] run item modify entity @s weapon.mainhand alterno:sword_blocking
+#remove blocking for nonlegcombat
+execute as @a[tag=!legcombat] if items entity @s weapon.mainhand *[custom_data~{alterno:{legcombat:1b}}] run item modify entity @s weapon.mainhand alterno:legcombat_remove_blocking
 
-execute as @a[tag=!legcombat] if items entity @s weapon.mainhand *[custom_data~{alterno:{legcombat:1b}}] run item modify entity @s weapon.mainhand alterno:remove_blocking
+#trigger legcombat
+execute as @a[scores={AlterTo_Legacy_Combatant=1..}] run function alterno:legacy_combatant/grant/grant_self
+scoreboard players enable @a AlterTo_Legacy_Combatant

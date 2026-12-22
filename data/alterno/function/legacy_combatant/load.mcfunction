@@ -1,4 +1,9 @@
-say load
+#say load
+
+#grant legcombat
+scoreboard objectives add AlterTo_Legacy_Combatant trigger
+
+#falling check
 scoreboard objectives add MotionY dummy
 
 #first retrieval
