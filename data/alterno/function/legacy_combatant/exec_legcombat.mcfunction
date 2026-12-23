@@ -1,5 +1,4 @@
 #data retrieval
-execute store result score @s EarlySpdFastWeapon run attribute @s minecraft:attack_speed get 10
 execute store result score @s EarlySpd run attribute @s minecraft:attack_speed get 1000
 execute store result score @s EarlyAtk run attribute @s minecraft:attack_damage get 1000
 
