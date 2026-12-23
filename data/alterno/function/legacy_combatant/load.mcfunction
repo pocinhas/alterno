@@ -13,6 +13,8 @@ scoreboard objectives add EarlyAtk dummy
 #absolute value with effects value
 scoreboard objectives add AbsAmplifDmg dummy
 scoreboard objectives add AbsSpd dummy
+scoreboard objectives add DmgDisplayAtk dummy
+scoreboard objectives add DmgDisplayResult dummy
 
 #new dmg output
 scoreboard objectives add ResultDmg dummy
