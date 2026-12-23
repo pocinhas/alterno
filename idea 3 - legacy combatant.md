@@ -20,7 +20,9 @@ to-do: maybe projectile kb
 probably useful:
 
 on desmos online calc, a=attack speed, b=damage:
-delta=1.8^{-0.05b-0.01a}\cdot(0.28b+0.87a^{0.5}+0.24ab)
-multiplier=-1+\frac{1.8^{-0.05b-0.01a}\cdot\left(0.32b+a^{0.5}+0.28ab-1\right)}{b} (mc multiplier assumes multiplying by 0 is x*1)
 
-((0@(x))^2)^(1/2) = abs(x)
+mc multiplier assumes multiplying by 0 is x*1
+
+0-2.999 speed = 1.8^{-0.05b-0.01a}\cdot(0.368a^{0.37}+0.24a)b | multiplier = -1+\frac{1.8^{-0.05b-0.01a}\cdot(0.368a^{0.37}+0.24a)b}{b}
+
+3+ speed = 2^{\left(0.001b\right)}\cdot0.7b | multiplier = -1+\frac{2^{\left(0.001b\right)}\cdot0.7b}{b}
