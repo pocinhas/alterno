@@ -3,10 +3,10 @@ execute store result score @s EarlySpdFastWeapon run attribute @s minecraft:atta
 execute store result score @s EarlySpd run attribute @s minecraft:attack_speed get 1000
 execute store result score @s EarlyAtk run attribute @s minecraft:attack_damage get 1000
 
-#apply critamplifier 1.5
+#apply critamplifier 1.5, function order is strength -> weakness -> dmgcalc
 execute if function alterno:legacy_combatant/checks/onground if function alterno:legacy_combatant/checks/falling if function alterno:legacy_combatant/checks/sprinting run function alterno:legacy_combatant/checks/strength {fake_crit:1.5}
 
-#apply critamplifier 1.0
+#apply critamplifier 1.0, function order is strength -> weakness -> dmgcalc
 function alterno:legacy_combatant/checks/strength {fake_crit:1.0}
 
 #sword blocking

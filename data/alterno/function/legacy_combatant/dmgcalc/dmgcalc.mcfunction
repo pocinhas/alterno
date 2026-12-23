@@ -1,5 +1,5 @@
 #calc AbsAmplifDmg
-$execute store result score @s AbsAmplifDmg run compute default integer {type:sub,left:{type:abs,input:{type:score,target:{type:context,target:"this"},score:"EarlyAtk"}},right:{type:mul,inputs:[3000,{type:add,inputs:[$(amplifier),1]}]}}
+$execute store result score @s AbsAmplifDmg run compute default integer {type:sub,left:{type:sub,left:{type:abs,input:{type:score,target:{type:context,target:"this"},score:"EarlyAtk"}},right:{type:mul,inputs:[3000,{type:add,inputs:[$(strength_amplifier),1]}]}},right:{type:mul,inputs:[-4000,{type:add,inputs:[$(weakness_amplifier),1]}]}}
 
 #calc AbsSpd
 execute store result score @s AbsSpd run compute default integer {type:abs,input:{type:sub,left:{type:score,target:{type:context,target:"this"},score:"EarlySpd"},right:196000}}
@@ -20,7 +20,7 @@ data modify storage alterno:legcombat result.value set string storage alterno:le
 execute unless score @s UpdateDisplayResultDmg = @s DisplayResultDmg run function alterno:legacy_combatant/dmgdisplay/showdmg
 
 #calc MultDmg
-$execute store result score @s MultDmg run compute default float {type:sub,left:{type:div,left:{type:mul,inputs:[$(fake_crit),{type:add,inputs:[{type:from_int,input:{type:score,target:"this",score:"ResultDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[$(amplifier),1]}]}]}]},right:{type:add,inputs:[{type:from_int,input:{type:score,target:"this",score:"AbsAmplifDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[$(amplifier),1]}]}]}},right:1} 1000
+$execute store result score @s MultDmg run compute default float {type:sub,left:{type:div,left:{type:mul,inputs:[$(fake_crit),{type:add,inputs:[{type:from_int,input:{type:score,target:"this",score:"ResultDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[$(strength_amplifier),1]}]},{type:mul,inputs:[-4000,{type:add,inputs:[$(weakness_amplifier),1]}]}]}]},right:{type:add,inputs:[{type:from_int,input:{type:score,target:"this",score:"AbsAmplifDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[$(strength_amplifier),1]}]},{type:mul,inputs:[-4000,{type:add,inputs:[$(weakness_amplifier),1]}]}]}},right:1} 1000
 execute store result storage alterno:legcombat mult.value float 0.001 run scoreboard players get @s MultDmg
 
 #apply attribute
