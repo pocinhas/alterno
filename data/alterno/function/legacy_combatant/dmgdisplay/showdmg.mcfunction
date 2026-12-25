@@ -1,1 +1,0 @@
-title @s actionbar [{"text":"Damage: "},{"storage":"alterno:legcombat","nbt":"result.value","color":"red"}]
