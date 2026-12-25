@@ -1,0 +1,7 @@
+{
+	"values":[
+		"alterno:common/load",
+		"alterno:vanilla/load",
+		"alterno:legacy_combatant/load"
+	]
+}

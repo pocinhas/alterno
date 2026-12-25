@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_custom_data",
+            "tag": "{alterno:{legcombat:1b}}"
+        },
+        {
+            "type": "minecraft:set_components",
+            "components": {
+                "minecraft:blocks_attacks": {
+                    "block_delay_seconds": 0,
+                    "damage_reductions": [
+                        {
+                            "horizontal_blocking_angle": 180,
+                            "base": 0,
+                            "factor": 0.5
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

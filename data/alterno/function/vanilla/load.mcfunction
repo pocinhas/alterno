@@ -1,0 +1,1 @@
+scoreboard objectives add AlterTo_Vanilla trigger

@@ -1,0 +1,18 @@
+#calc AbsAmplifDmg
+execute store result score @s AbsAmplifDmg run compute default integer {type:sub,left:{type:add,inputs:[{type:score,target:{type:context,target:"this"},score:"EarlyAtk"},{type:mul,inputs:[4000,{type:add,inputs:[{type:score,target:{type:context,target:"this"},score:"WeaknessAmp"},1]}]}]},right:{type:mul,inputs:[3000,{type:add,inputs:[{type:score,target:{type:context,target:"this"},score:"StrengthAmp"},1]}]}}
+execute if score @s AbsAmplifDmg matches ..-1 run scoreboard players set @s AbsAmplifDmg 0
+
+#calc AbsSpd
+execute store result score @s AbsSpd run compute default integer {type:abs,input:{type:sub,left:{type:score,target:{type:context,target:"this"},score:"EarlySpd"},right:196000}}
+
+
+
+#calc normal ResultDmg (sword speed or slightly faster)
+execute if score @s AbsSpd matches ..2999 store result score @s ResultDmg run compute default float {type:mul,inputs:[{type:pow,base:1.8,exponent:{type:add,inputs:[{type:mul,inputs:[-0.00005,{type:from_int,input:{type:score,target:"this",score:"AbsAmplifDmg"}}]},{type:mul,inputs:[-0.00001,{type:from_int,input:{type:score,target:"this",score:"AbsSpd"}}]}]}},{type:add,inputs:[{type:mul,inputs:[0.368,{type:pow,base:{type:mul,inputs:[0.001,{type:from_int,input:{type:score,target:"this",score:"AbsSpd"}}]},exponent:0.37}]},{type:mul,inputs:[0.00024,{type:from_int,input:{type:score,target:"this",score:"AbsSpd"}}]}]},{type:mul,inputs:[0.001,{type:from_int,input:{type:score,target:"this",score:"AbsAmplifDmg"}}]}]} 1000
+
+#calc >3 speed
+execute if score @s AbsSpd matches 3000.. store result score @s ResultDmg run compute default float {type:mul,inputs:[{type:pow,base:2.0,exponent:{type:mul,inputs:[0.000001,{type:from_int,input:{type:score,target:"this",score:"AbsAmplifDmg"}}]}},{type:mul,inputs:[0.0007,{type:from_int,input:{type:score,target:"this",score:"AbsAmplifDmg"}}]}]} 1000
+
+#calculate both multipliers independently
+execute store result score @s CacheMult run compute default float {type:sub,left:{type:div,left:{type:mul,inputs:[1.0,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"ResultDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"StrengthAmp"}},1]}]},{type:mul,inputs:[-4000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"WeaknessAmp"}},1]}]}]}]},right:{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"AbsAmplifDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"StrengthAmp"}},1]}]},{type:mul,inputs:[-4000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"WeaknessAmp"}},1]}]}]}},right:1} 1000
+execute store result score @s CacheCritMult run compute default float {type:sub,left:{type:div,left:{type:mul,inputs:[1.5,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"ResultDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"StrengthAmp"}},1]}]},{type:mul,inputs:[-4000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"WeaknessAmp"}},1]}]}]}]},right:{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"AbsAmplifDmg"}},{type:mul,inputs:[3000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"StrengthAmp"}},1]}]},{type:mul,inputs:[-4000,{type:add,inputs:[{type:from_int,input:{type:score,target:{type:context,target:"this"},score:"WeaknessAmp"}},1]}]}]}},right:1} 1000
